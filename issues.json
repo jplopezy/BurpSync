@@ -1,0 +1,20 @@
+{
+    "issues": [
+        {
+            "id": "1",
+            "name": "Client-Side Cache Poisoning",
+            "severity": "High",
+            "host": "api.etoro.com",
+            "path": "/favicon.ico",
+            "description": "The server is vulnerable to CSD leading to persistent cache poisoning."
+        },
+        {
+            "id": "2",
+            "name": "Client-Side Cache Poisoning",
+            "severity": "High",
+            "host": "recruit.linepluscorp.com",
+            "path": "/favicon.ico",
+            "description": "The server is vulnerable to CSD leading to persistent cache poisoning."
+        }
+    ]
+}

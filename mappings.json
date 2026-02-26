@@ -1,0 +1,9 @@
+{
+    "mappings": [
+        {
+            "issue_id": "1",
+            "file": "poc_etoro.py",
+            "line": 5
+        }
+    ]
+}
